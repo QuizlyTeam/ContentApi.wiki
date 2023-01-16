@@ -3,7 +3,7 @@ Here are steps you need to take for using this app:
 > ❗ **NOTICE** ❗ \
 > You need to add `key.json` to access functions that use Firebase
 
-1. Make sure that you have installed python in version at least 3.10.
+1. Make sure that you have installed python in version at least 3.10. Also you have to run it on Linux.
 1. Clone repository and install required dependencies with custom command.
 
 ```bash
