@@ -37,7 +37,7 @@ virtualenv:       ## Create a virtual environment.
 switch-to-poetry: ## Switch to poetry package manager.
 ```
 
-2. Run the API server.
+3. Run the API server.
 
 ```bash
 contentapi
@@ -65,7 +65,7 @@ Options:
   --help                          Show this message and exit.
 ```
 
-3. Run the API server with specified environment.
+4. Run the API server with specified environment.
 If you want to switch the default environment (development), you should set CONTENTAPI_ENV variable.
 
 ```bash
@@ -77,7 +77,7 @@ Available environments:
 - production
 - testing
 
-4. Run the API server with docker 🐳.
+5. Run the API server with docker 🐳.
 
 ```bash
 docker build -t [image-name] .
